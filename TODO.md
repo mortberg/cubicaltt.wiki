@@ -6,7 +6,7 @@ TODO:
 
 - Introduce both glue and glueIso so that we can easily experiment with glueing with equivs and isos.
 
-- Add split as an expression (with an extra argument for the type). This should simplify some code as we can use nested splits again. 
+- Add split as an expression (with an extra argument for the type). This should simplify some examples as we can use nested splits again. 
 
 - Rename Id into Path.
 
