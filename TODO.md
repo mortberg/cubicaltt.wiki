@@ -26,6 +26,8 @@ TODO:
 
 - Add a flag to run the code in batch mode (ie just typecheck a file without entering the REPL loop).
 
+- Correct the program for HITs
 
+- Rewrite Guillaume's pi4s3 example
 
 Finished:
